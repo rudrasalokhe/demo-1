@@ -20,6 +20,10 @@ Open http://localhost:4173. On Windows, `start-local.ps1` runs the same server f
 - Responsive mobile layouts and reduced-motion support.
 - Session, date, time and contact-detail selection with a downloadable booking summary.
 
+## Deploy to Vercel
+
+Import this repository with the project root set to the repository root. The included `vercel.json` selects `dist` as the output directory and skips installation and builds because the website is already static. Git pushes to `main` trigger Vercel's connected deployment.
+
 ## Booking status
 
 This is an independent design concept. The booking flow uses sample slots and creates a demo summary. It does not check live availability, reserve a slot, send enquiries or accept payments.
