@@ -1,3 +1,18 @@
 pitch-preview.html
 booking-check.html
 contact-sheet.jpg
+
+design-archive/
+contact-check.html
+
+reference-study/
+motion-preview.html
+
+# Local design drafts and generated QA assets
+dialog-style.tmp
+editorial-sheet.jpg
+editorial-sources.json
+dist/images/editorial-*.jpg
+dist/images/portrait-*.jpg
+dist/fonts/*.woff2
+dist/fonts/sans.ttf
